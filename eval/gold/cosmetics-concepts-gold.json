@@ -1,0 +1,159 @@
+{
+  "clusters": [
+    {
+      "id": "c-responsible-person",
+      "category": "synonym",
+      "definitionKeywords": [
+        "manufacturer"
+      ],
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "responsible person|责任人"
+        },
+        {
+          "path": "web/fda-mocra-registration-listing.txt",
+          "term": "responsible person|责任人"
+        }
+      ]
+    },
+    {
+      "id": "c-adverse-event",
+      "category": "hyponym",
+      "definitionKeywords": [
+        "health-related event"
+      ],
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "adverse event|不良事件"
+        }
+      ]
+    },
+    {
+      "id": "c-serious-adverse-event",
+      "category": "hyponym",
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "serious adverse event|严重不良事件"
+        }
+      ]
+    },
+    {
+      "id": "c-cosmetic-product",
+      "category": "single",
+      "definitionKeywords": [
+        "preparation"
+      ],
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "cosmetic product|化妆品产品"
+        }
+      ]
+    },
+    {
+      "id": "c-facility",
+      "category": "single",
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "facility|设施"
+        }
+      ]
+    },
+    {
+      "id": "c-safe",
+      "category": "single",
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "safe|安全"
+        }
+      ]
+    },
+    {
+      "id": "c-adequate-substantiation",
+      "category": "single",
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "adequate substantiation of safety|充分的安全性证明|安全性充分证明"
+        }
+      ]
+    },
+    {
+      "id": "c-professional",
+      "category": "single",
+      "mentions": [
+        {
+          "path": "law/us-mocra-02-sec-3502-part1.txt",
+          "term": "professional|专业人员"
+        }
+      ]
+    },
+    {
+      "id": "c-iecic-list-1",
+      "category": "synonym",
+      "mentions": [
+        {
+          "path": "data/raw/nmpa/IECIC_Catalog_I_20250623_notes.txt",
+          "term": "已使用化妆品原料目录Ⅰ|已使用化妆品原料目录|IECIC"
+        },
+        {
+          "path": "web/nmpa-iecic-announcement-61-2025.txt",
+          "term": "List I|Inventory of Existing Cosmetic Ingredients|IECIC|已使用化妆品原料目录"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "path": "law/us-mocra-03-sec-3502-part2.txt",
+      "term": "responsible person",
+      "cluster": "c-responsible-person"
+    },
+    {
+      "path": "law/us-mocra-03-sec-3502-part2.txt",
+      "term": "cosmetic product",
+      "cluster": "c-cosmetic-product"
+    },
+    {
+      "path": "law/us-mocra-04-sec-3503-to-sec-3508.txt",
+      "term": "adverse event",
+      "cluster": "c-adverse-event"
+    },
+    {
+      "path": "law/us-mocra-04-sec-3503-to-sec-3508.txt",
+      "term": "facility",
+      "cluster": "c-facility"
+    }
+  ],
+  "resolve": [
+    {
+      "term": "responsible person",
+      "expect": "c-responsible-person"
+    },
+    {
+      "term": "adverse event",
+      "expect": "c-adverse-event"
+    },
+    {
+      "term": "cosmetic product",
+      "expect": "c-cosmetic-product"
+    },
+    {
+      "term": "facility",
+      "expect": "c-facility"
+    },
+    {
+      "term": "serious adverse event",
+      "expect": "clarify:domain"
+    },
+    {
+      "term": "nonexistent-term-placeholder",
+      "expect": "NOT_FOUND"
+    }
+  ]
+}

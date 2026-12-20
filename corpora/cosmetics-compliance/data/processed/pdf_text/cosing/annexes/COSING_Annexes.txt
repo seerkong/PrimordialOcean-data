@@ -1,0 +1,60 @@
+# cosmetics pdf_text_extract (metadata; not part of the official PDF)
+# pdf_path: /workspace/knowledge-crawler/cosmetics/data/raw/cosing/annexes/COSING_Annexes.pdf
+# source_url: https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/export
+# extracted_at: 2026-11-25T10:06:28+08:00
+# timezone: Asia/Shanghai (UTC+8)
+# pages: 2
+# tool: pdftotext version 25.03.0
+# pdf_sha256: 6829ae1698dbfd821e4e3818a87605d9e2760c6d7f0a8373f78bf09454ec742a
+# status: ok
+# --- begin extracted text ---
+----- page 1 of 2 -----
+
+List of Regulation Annexes
+
+
+Preamble to Annexes II to VI
+
+(1) For the purposes of the Annexes II to VI:
+(a) "Rinse-off product" means a cosmetic product which is intended to be removed after application on the skin, the hair or the mucous
+membranes;
+(b) "Leave-on product" means a cosmetic product which is intended to stay in prolonged contact with the skin, the hair or the mucous
+membranes;
+(c) "Hair product" means a cosmetic product which is intended to be applied on the hair of head or face, except eye lashes;
+(d) "Skin product" means a cosmetic product which is intended to be applied on the skin;
+(e) "Lip product" means a cosmetic product which is intended to be applied on the lips;
+(f) "Face product" means a cosmetic product which is intended to be applied on the skin of the face;
+(g) "Nail product" means a cosmetic product which is intended to be applied on nails;
+(h) "Oral product" means a cosmetic product which is intended to be applied on teeth or the mucous membranes of the oral cavity;
+(i) "Product applied on mucous membranes" means a cosmetic product which is intended to be applied on the mucous membranes - of
+the oral cavity,
+- on the rim of the eyes,
+- or of the external genital organs;
+(j) "Eye product" means a cosmetic product which is intended to be applied in the vicinity of the eyes;
+(k) "Professional use" means the application and use of cosmetic products by persons in the exercise of their professional activity.
+
+(2) In order to facilitate substance identification, the following descriptors are used:
+- The Non-proprietary Names (INN) for pharmaceutical products, WHO, Geneva, August 1975;
+- The Chemical Abstracts Service numbers (CAS);
+- The EC number which correspond to either the European Inventory of Existing Commercial chemical Substances (EINECS) numbers or
+the European List of Notified Chemical Substances (ELINCS) numbers or the registration
+number given under Regulation (EC) No 1907/2006;
+- The XAN which is the name approved by specific country (X), e.g. USAN which correspond to the United State approved name;
+- The name in the glossary of common ingredient names referred to in Article 33 of this Regulation.
+
+(3) Substances listed in Annexes III to VI do not cover nanomaterials, except where specifically mentioned.
+
+
+
+
+         #                                                                Description
+I                    COSMETIC PRODUCT SAFETY REPORT
+II                   LIST OF SUBSTANCES PROHIBITED IN COSMETIC PRODUCTS
+
+----- page 2 of 2 -----
+
+III   LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS
+      LAID DOWN
+IV    LIST OF COLORANTS ALLOWED IN COSMETIC PRODUCTS
+V     LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS
+VI    LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS

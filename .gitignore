@@ -1,0 +1,51 @@
+# Local workspaces, embedded PostgreSQL databases, SQLite runtime files
+workspaces/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db*
+pg_embed/
+
+# Local model weights & Python virtual environments (too large for Git)
+models/
+*.gguf
+*.onnx
+*.bin
+*.safetensors
+.venv/
+**/.rerank-venv/
+**/__pycache__/
+*.pyc
+
+# Generated evaluation caches, logs, checkpoints and reports
+eval/cache/
+eval/reports/
+*.checkpoint.jsonl
+*.ckpt
+*.log
+
+# Private credentials & local config
+.env
+.env.*
+!.env.example
+config/llm-providers.json
+*.local.json
+
+# Third-party external benchmarks (download separately under upstream licenses)
+external-benchmarks/
+corpora/enterprise-rag-bench/
+corpora/enterprise-rag-bench-*/
+corpora/domainrag/
+corpora/domainrag-cf/
+corpora/multihop/
+eval/gold/domainrag-manifest.json
+eval/gold/multihop-manifest.json
+
+# Large binary catalogs (rebuild locally from public sources)
+catalogs/*.sqlite
+
+# OS artifacts
+.DS_Store
+._*
+Thumbs.db

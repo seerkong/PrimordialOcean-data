@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "description": "External third-party benchmarks used to evaluate PrimordialOcean.cs. Downloaded on demand into PRIMORDIAL_OCEAN_BENCHMARKS_DIR (default: ./external-benchmarks, gitignored). Each benchmark remains governed by its own upstream license.",
+  "benchmarks": [
+    {
+      "id": "enterprise-rag-bench",
+      "dirName": "EnterpriseRAG-Bench",
+      "kind": "git",
+      "url": "https://github.com/onyx-dot-app/EnterpriseRAG-Bench.git",
+      "commit": "d36685e273713975ee20299bbf1ab64165575b3c",
+      "license": "MIT",
+      "nonCommercial": false,
+      "estimatedSize": "~3 GB (after extracting corpus archive per upstream README)",
+      "usedBy": [
+        "eval/scripts/eval_enterprise_rag.py",
+        "eval/scripts/build_35k_corpus.py",
+        "eval/scripts/bench_p5_ab.py"
+      ],
+      "notes": "Multi-source enterprise RAG benchmark (Slack, Gmail, Linear, GDrive, HubSpot, Fireflies, GitHub, Jira, Confluence)."
+    },
+    {
+      "id": "multihop-rag",
+      "dirName": "MultiHop-RAG",
+      "kind": "git",
+      "url": "https://github.com/yixuantt/MultiHop-RAG.git",
+      "commit": "c1c1287aa60a94acf9c4d20c891c9cd611a0f6e8",
+      "license": "ODC-BY",
+      "nonCommercial": false,
+      "estimatedSize": "~30 MB",
+      "usedBy": [
+        "eval/scripts/build_open_corpora.py",
+        "eval/scripts/run_retrieval_eval.py",
+        "eval/scripts/run_skill_qa_eval.py"
+      ],
+      "notes": "English multi-hop news retrieval & QA benchmark (609 articles, 2,556 queries)."
+    },
+    {
+      "id": "domainrag",
+      "dirName": "DomainRAG",
+      "kind": "git",
+      "url": "https://github.com/ShootingWong/DomainRAG.git",
+      "commit": "f6ca1941a71ff19f6d73bd7588842bb92a6113e3",
+      "license": "CC BY-NC-SA 4.0",
+      "nonCommercial": true,
+      "estimatedSize": "~40 MB",
+      "usedBy": [
+        "eval/scripts/build_open_corpora.py",
+        "eval/scripts/run_retrieval_eval.py",
+        "eval/scripts/run_skill_qa_eval.py"
+      ],
+      "notes": "Non-commercial license (CC BY-NC-SA 4.0). Chinese time-sensitive, multi-doc, noisy, and structured QA."
+    },
+    {
+      "id": "trace-ou-bench",
+      "dirName": "TRACE-OU-Bench",
+      "kind": "git-lfs",
+      "url": "https://huggingface.co/datasets/TRACE-OU/TRACE-OU-Bench",
+      "commit": "31c551c2474140c70c1b2c2cb5804681fab3c9e9",
+      "license": "Unspecified (check upstream dataset card)",
+      "nonCommercial": true,
+      "estimatedSize": "~25 MB",
+      "usedBy": [
+        "eval/scripts/eval_trace_ou.py"
+      ],
+      "notes": "Ontology update proposal verification benchmark (ACCEPT/MODIFY/REJECT)."
+    },
+    {
+      "id": "ontology-bench",
+      "dirName": "OntologyBench",
+      "kind": "git",
+      "url": "https://github.com/HKUST-KnowComp/OntologyBench.git",
+      "commit": "6988e1e03417bf6290d4aa7c195387dc3e5504b5",
+      "license": "Apache-2.0",
+      "nonCommercial": false,
+      "estimatedSize": "~15 MB",
+      "usedBy": [
+        "PrimordialOcean.Studio bench-ontology"
+      ],
+      "notes": "Evaluation harness for tabular schema ontology induction."
+    },
+    {
+      "id": "ontology-bench-data",
+      "dirName": "OntologyBench-Data",
+      "kind": "git-lfs",
+      "url": "https://huggingface.co/datasets/Eason-nuo/OntologyBench",
+      "commit": "2b50d1abd235491502f916e8b410dfbfe0c04961",
+      "license": "Check upstream HuggingFace dataset card",
+      "nonCommercial": false,
+      "estimatedSize": "~500 MB (requires git-lfs)",
+      "usedBy": [
+        "PrimordialOcean.Studio bench-ontology"
+      ],
+      "notes": "Dataset files (109 units / 1,157 tables / gold ontologies) for Studio bench-ontology."
+    },
+    {
+      "id": "text2kgbench",
+      "dirName": "Text2KGBench",
+      "kind": "git",
+      "url": "https://github.com/cenguix/Text2KGBench.git",
+      "commit": "50a3d255371b8817cdff70fd88459ac82b339cfe",
+      "license": "Apache-2.0",
+      "nonCommercial": false,
+      "estimatedSize": "~50 MB",
+      "usedBy": [
+        "PrimordialOcean.Studio bench-text2kg"
+      ],
+      "notes": "Ontology-driven triple extraction benchmark (Wikidata-TekGen)."
+    },
+    {
+      "id": "oaei-knowledgegraph",
+      "dirName": "OAEI-KnowledgeGraph",
+      "kind": "manual",
+      "url": "https://oaei.ontologymatching.org/2023/knowledgegraph/index.html",
+      "commit": null,
+      "license": "Check upstream OAEI Track terms",
+      "nonCommercial": false,
+      "estimatedSize": "~407 MB (knowledgegraph_v4.zip)",
+      "usedBy": [
+        "PrimordialOcean.Studio bench-oaei"
+      ],
+      "notes": "Download knowledgegraph_v4.zip from the official OAEI Knowledge Graph track page into external-benchmarks/OAEI-KnowledgeGraph/."
+    }
+  ]
+}

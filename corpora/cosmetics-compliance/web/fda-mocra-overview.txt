@@ -1,0 +1,60 @@
+# FDA MoCRA Overview
+Source: data/raw/fda/mocra/mocra.html
+
+What's New
+October 29, 2026
+FDA issued a final guidance document for the cosmetics industry as part of our ongoing activities to implement the provisions added or required by the Modernization of Cosmetics Regulation Act of 2022 (MoCRA).
+Questions and Answers Regarding Mandatory Cosmetics Recalls: Guidance for Industry | FDA
+May 4, 2026
+FDA posted an FDA Voices blog sharing how we’re implementing the Modernization of Cosmetics Regulation Act of 2022 (MoCRA) to positively impact public health.
+February 5, 2026
+FDA provided a comprehensive overview of the FDA’s regulatory authorities over cosmetic products, including those added by MoCRA, at FDA Grand Rounds .
+Background on the Modernization of Cosmetics Regulation Act of 2022 (MoCRA)
+On average people use 6 to 12 cosmetics products daily. Examples of some of these products include makeup, nail polishes, shaving cream and other grooming products, perfumes, face and body cleansers, haircare products, moisturizers, and other skincare products.
+The Modernization of Cosmetics Regulation Act of 2022  (MoCRA) is the most significant expansion of FDA’s authority to regulate cosmetics since the Federal Food, Drug, and Cosmetic (FD&C) Act was passed in 1938. This new law helps ensure the safety of cosmetic products many consumers use daily.
+Key Terms
+Adverse Event : any health-related event associated with the use of a cosmetic product that is adverse
+Facility : any establishment (including an establishment of an importer) that manufactures or processes cosmetic products distributed in the United States
+Responsible Person : the manufacturer, packer, or distributor of a cosmetic product whose name appears on the label of such cosmetic product in accordance with section 609(a) of the FD&C Act or section 4(a) of the Fair Packaging and Labeling Act
+Serious Adverse Event : an adverse event that
+(A) results in: death; a life-threatening experience; inpatient hospitalization; a persistent or significant disability or incapacity; a congenital anomaly or birth defect; an infection; or significant disfigurement (including serious and persistent rashes, second- or third-degree burns, significant hair loss, or persistent or significant alteration of appearance), other than as intended under conditions of use that are customary or usual; or
+(B) requires, based on reasonable medical judgment, a medical or surgical intervention to prevent an outcome described in (A) above.
+MoCRA provides new authorities to FDA including:
+Records Access : If certain conditions are met, FDA can access and copy certain records related to a cosmetic product, including safety records. For more information, please see the Draft Guidance for Industry: FDA Records Access Authority for Cosmetic Products .
+Mandatory Recall Authority : If the agency determines that there is a reasonable probability that a cosmetic is adulterated or misbranded and the use of or exposure to the cosmetic will cause serious adverse health consequences or death, FDA has the authority to order a mandatory recall if the responsible person refuses to do so voluntarily. For more information, see Questions and Answers Regarding Mandatory Cosmetics Recalls .
+MoCRA establishes the following new requirements for industry:
+Adverse Event Reporting : A responsible person is required to report serious adverse events associated with the use of cosmetic products in the United States to FDA within 15 business days. The responsible person must include a copy of the label on or within the retail packaging of such cosmetic product. If the responsible person receives medical or other information about the adverse event within 1 year of the initial report to FDA, they must submit this new information to FDA within 15 business days. FDA will also have access to adverse event reports during an inspection.
+It is mandatory for responsible persons to submit serious adverse event reports for cosmetic products. Responsible persons can submit serious adverse event reports for cosmetic products to FDA using either electronic or paper form submissions. To learn more, see “How Industry Reports Serious Adverse Events” at  How to Report a Cosmetic Product Related Complaint | FDA .
+For more information about cosmetic adverse events submitted to FDA, please see the FDA Adverse Event Monitoring System (AEMS) Public Dashboard for Cosmetic Products , a user-friendly and interactive web-based tool that was created to improve transparency and give the public the ability to query the FDA AEMS (formerly FDA Adverse Event Reporting System [FAERS]) database on adverse event reports associated with cosmetic products.
+Facility Registration : Manufacturers and processors must register their facilities with FDA and renew their registration every two years.
+FDA has the authority to suspend a facility’s registration if the agency determines that a cosmetic product manufactured or processed by the registered facility and distributed in the United States has a reasonable probability of causing serious adverse health consequences or death to humans, and the agency has a reasonable belief that other products manufactured or processed by the facility may be similarly affected because of a failure that cannot be isolated to a product or products, or is sufficiently pervasive to raise concerns about other products manufactured in the facility. If a facility’s registration is suspended, it is a prohibited act to distribute or sell (or otherwise introduce or deliver into commerce) in the United States cosmetic products from the facility.
+Product Listing: A responsible person must list each marketed cosmetic product with FDA, including product ingredients, and provide any updates annually.
+For additional information, see  Registration & Listing of Cosmetic Product Facilities and Products .
+Safety Substantiation : Companies and individuals who manufacture or market cosmetics have a responsibility to ensure the safety of their products. Neither the law nor FDA regulations require specific tests to demonstrate the safety of individual products or ingredients.
+A responsible person is required to ensure and maintain records supporting adequate safety substantiation of their cosmetic products. Manufacturers can use relevant safety data that is already available to support the safety of their products. Animal testing is not a requirement for marketing a cosmetic product. It’s important, however, that all data used to support the safety are derived from scientifically robust methods.
+For more resources on cosmetics safety substantiation, please visit  Product Testing of Cosmetics .
+MoCRA requires FDA to establish regulations for :
+Good Manufacturing Practice (GMP) requirements for facilities that manufacture cosmetic products. For more information, please visit: Public Meeting: Good Manufacturing Practices for Cosmetic Products Listening Session
+Draft Guidance for Industry: Cosmetic Good Manufacturing Practices
+Fragrance allergen labeling requirements.
+Standardized testing methods for detecting and identifying asbestos in talc -containing cosmetic products.  Withdrawal: Testing Methods for Detecting and Identifying Asbestos in Talc-Containing Cosmetic Products (November 2025)
+Proposed Rule: Testing Methods for Detecting and Identifying Asbestos in Talc-Containing Cosmetic Products (December 2024)
+MoCRA requires FDA to publish a report summarizing:
+The results of the assessment of the use of per- and polyfluoroalkyl substances (“PFAS”) in cosmetic products and the scientific evidence regarding the safety of such use in cosmetic products, including any risks associated with such use.
+On December 29, 2025, FDA published a report, entitled "Report on the Use of PFAS in Cosmetic Products and Associated Risks," which summarizes the results of FDA's assessment of PFAS in cosmetic products and the scientific evidence regarding the safety of such use, including any associated risks. See the report at: Report on the Use of PFAS in Cosmetic Products and Associated Risks .
+Exemptions
+MoCRA exempts certain small businesses from GMP, registration, and product listing requirements.
+However, such exemptions do not apply to manufacturers or facilities that manufacture or process the following cosmetic products:
+Products that regularly come into contact with mucus membrane of the eye under customary or usual conditions of use.
+Products that are injected.
+Products that are intended for internal use.
+Products that are intended to alter appearance for more than 24 hours under customary or usual conditions of use and removal by the consumer is not part of such conditions of use.
+Exemptions also exist for certain products and facilities that are subject to requirements for drugs and devices.
+Webinar
+FDA Grand Rounds – Postmarket Regulation of Cosmetic Products: The Who, What, When, Why and How - 02/05/2026 | FDA
+This lecture provided a comprehensive overview of FDA's regulatory authorities over cosmetic products, including those added by MoCRA. FDA also presented the various tools available for industry to register their facilities and list their cosmetic products and how industry and consumers can report adverse events from use of cosmetic products to FDA.
+Inquiries about MoCRA can be directed to the Food and Cosmetic Information Center (FCIC) .
+Content current as of:
+10/29/2026
+Regulated Product(s)
+Cosmetics

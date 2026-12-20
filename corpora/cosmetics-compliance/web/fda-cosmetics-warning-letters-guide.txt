@@ -1,0 +1,17 @@
+# FDA Warning Letters Related to Cosmetics
+Source: data/raw/fda/mocra/warning-letters-related-cosmetics.html
+
+FDA issues Warning Letters to let companies know that they have violated the laws we enforce and to tell them what corrective action they need to take.
+For more information on Warning Letters in general, please see: General FDA Warning Letters .
+Matters described in FDA Warning Letters may have been subject to subsequent interaction between FDA and the recipient of the letter that may have changed the regulatory status of the issues discussed in the letter. Warning Letters may be obtained by using the Warning Letters Search Tool . If you would like to obtain available additional information on the current status of an issue in a particular Warning Letter on this website, please contact FDA or the recipient of the letter directly. Inquiries to FDA should be sent to: Food and Drug Administration, Division of Freedom of Information (HFI-35), 5600 Fishers Lane, Rockville, MD 20857. For instructions on submitting a request online, see How to Make a FOIA Request .
+Resources
+Recalls, Market Withdrawals, & Safety Alerts
+Is It a Cosmetic, a Drug, or Both? (Or Is It Soap?)
+FDA Authority Over Cosmetics
+Key Terms for Cosmetics Regulation: Interstate Commerce, Adulterated, and Misbranded
+Import Alerts for Industry Cosmetics
+How to Make a FOIA Request
+Content current as of:
+08/26/2026
+Regulated Product(s)
+Cosmetics

@@ -1,0 +1,372 @@
+{
+ "clusters": [
+  {
+   "id": "m-gmv-v1",
+   "category": "versioned",
+   "domain": null,
+   "version": "2024-01-01",
+   "definitionKeywords": [
+    "下单"
+   ],
+   "systemKeywords": [
+    "ads_trade_gmv_d"
+   ],
+   "mentions": [
+    {
+     "path": "ecom/gmv-2024.md",
+     "term": "GMV"
+    }
+   ]
+  },
+  {
+   "id": "m-gmv-v2",
+   "category": "synonym",
+   "domain": "电商交易",
+   "version": "2025-01-01",
+   "definitionKeywords": [
+    "支付"
+   ],
+   "systemKeywords": [
+    "ADS"
+   ],
+   "mentions": [
+    {
+     "path": "ecom/gmv-2025.md",
+     "term": "GMV"
+    },
+    {
+     "path": "ecom/dashboard-glossary.md",
+     "term": "成交额|GMV|交易总额"
+    }
+   ]
+  },
+  {
+   "id": "m-repurchase",
+   "category": "synonym",
+   "domain": "电商交易",
+   "definitionKeywords": [
+    "2 次"
+   ],
+   "mentions": [
+    {
+     "path": "ecom/repurchase.md",
+     "term": "复购率"
+    },
+    {
+     "path": "ecom/dashboard-glossary.md",
+     "term": "回购率|复购率"
+    }
+   ]
+  },
+  {
+   "id": "m-aov",
+   "category": "single",
+   "domain": "电商交易",
+   "definitionKeywords": [
+    "支付买家数"
+   ],
+   "mentions": [
+    {
+     "path": "ecom/aov.md",
+     "term": "客单价|AOV"
+    }
+   ]
+  },
+  {
+   "id": "m-refund-dw",
+   "category": "multi-system",
+   "domain": "电商交易",
+   "definitionKeywords": [
+    "金额"
+   ],
+   "systemKeywords": [
+    "数据仓库",
+    "ADS"
+   ],
+   "mentions": [
+    {
+     "path": "ecom/refund-rate-dw.md",
+     "term": "退款率"
+    }
+   ]
+  },
+  {
+   "id": "m-refund-bi",
+   "category": "multi-system",
+   "domain": "电商交易",
+   "definitionKeywords": [
+    "订单数"
+   ],
+   "systemKeywords": [
+    "BI"
+   ],
+   "mentions": [
+    {
+     "path": "bi/refund-rate-bi.md",
+     "term": "退款率"
+    }
+   ]
+  },
+  {
+   "id": "m-revenue",
+   "category": "synonym",
+   "domain": "财务",
+   "definitionKeywords": [
+    "控制权"
+   ],
+   "systemKeywords": [
+    "ERP"
+   ],
+   "mentions": [
+    {
+     "path": "finance/revenue-recognition.md",
+     "term": "营业收入"
+    },
+    {
+     "path": "finance/glossary.md",
+     "term": "营收|营业收入"
+    }
+   ]
+  },
+  {
+   "id": "m-gross-margin",
+   "category": "single",
+   "domain": "财务",
+   "definitionKeywords": [
+    "营业成本"
+   ],
+   "systemKeywords": [
+    "ERP"
+   ],
+   "mentions": [
+    {
+     "path": "finance/glossary.md",
+     "term": "毛利率"
+    }
+   ]
+  },
+  {
+   "id": "m-dau-growth",
+   "category": "homonym",
+   "domain": "用户增长",
+   "definitionKeywords": [
+    "设备"
+   ],
+   "systemKeywords": [
+    "埋点"
+   ],
+   "mentions": [
+    {
+     "path": "growth/active-users.md",
+     "term": "活跃用户数"
+    },
+    {
+     "path": "growth/metrics-handbook.md",
+     "term": "DAU|活跃用户数"
+    }
+   ]
+  },
+  {
+   "id": "m-new-users",
+   "category": "single",
+   "domain": "用户增长",
+   "definitionKeywords": [
+    "首次启动"
+   ],
+   "systemKeywords": [
+    "埋点"
+   ],
+   "mentions": [
+    {
+     "path": "growth/metrics-handbook.md",
+     "term": "新增用户数"
+    }
+   ]
+  },
+  {
+   "id": "m-active-cs",
+   "category": "homonym",
+   "domain": "客户服务",
+   "definitionKeywords": [
+    "咨询"
+   ],
+   "systemKeywords": [
+    "CRM"
+   ],
+   "mentions": [
+    {
+     "path": "cs/service-metrics.md",
+     "term": "活跃用户数"
+    }
+   ]
+  },
+  {
+   "id": "m-frt",
+   "category": "single",
+   "domain": "客户服务",
+   "definitionKeywords": [
+    "首次回复"
+   ],
+   "systemKeywords": [
+    "CRM"
+   ],
+   "mentions": [
+    {
+     "path": "cs/service-metrics.md",
+     "term": "首次响应时长"
+    }
+   ]
+  },
+  {
+   "id": "m-turnover-old",
+   "category": "correction",
+   "version": "2024-06",
+   "definitionKeywords": [
+    "销售收入"
+   ],
+   "systemKeywords": [
+    "ERP"
+   ],
+   "mentions": [
+    {
+     "path": "supply/inventory-turnover.md",
+     "term": "库存周转天数"
+    }
+   ]
+  },
+  {
+   "id": "m-turnover-new",
+   "category": "correction",
+   "version": "2025-03-15",
+   "definitionKeywords": [
+    "日均销售成本"
+   ],
+   "systemKeywords": [
+    "ERP"
+   ],
+   "mentions": [
+    {
+     "path": "supply/erratum-2025-03.md",
+     "term": "库存周转天数"
+    },
+    {
+     "path": "supply/kpi-overview.md",
+     "term": "周转天数|库存周转天数"
+    }
+   ]
+  },
+  {
+   "id": "m-fulfill-v1",
+   "category": "versioned",
+   "version": "2024-01-01",
+   "definitionKeywords": [
+    "承诺时效"
+   ],
+   "systemKeywords": [
+    "WMS"
+   ],
+   "mentions": [
+    {
+     "path": "supply/fulfillment.md",
+     "term": "订单履约率"
+    }
+   ]
+  },
+  {
+   "id": "m-fulfill-v2",
+   "category": "versioned",
+   "domain": "供应链",
+   "version": "2025-07-01",
+   "definitionKeywords": [
+    "预售"
+   ],
+   "systemKeywords": [
+    "WMS"
+   ],
+   "mentions": [
+    {
+     "path": "supply/fulfillment-2025.md",
+     "term": "订单履约率"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "path": "ops/weekly-review-2025w10.md",
+   "term": "活跃用户数",
+   "cluster": "m-dau-growth"
+  },
+  {
+   "path": "cs/monthly-report-2025-02.md",
+   "term": "活跃用户数",
+   "cluster": "m-active-cs"
+  },
+  {
+   "path": "mgmt/board-summary-2025q1.md",
+   "term": "GMV",
+   "cluster": "m-gmv-v2"
+  },
+  {
+   "path": "mgmt/board-summary-2025q1.md",
+   "term": "营业收入",
+   "cluster": "m-revenue"
+  },
+  {
+   "path": "ops/ambiguous-note.md",
+   "term": "活跃用户数",
+   "cluster": null
+  },
+  {
+   "path": "supply/kpi-overview.md",
+   "term": "订单履约率",
+   "cluster": null
+  }
+ ],
+ "resolve": [
+  {
+   "term": "活跃用户数",
+   "expect": "clarify:domain"
+  },
+  {
+   "term": "活跃用户数",
+   "domain": "用户增长",
+   "expect": "m-dau-growth"
+  },
+  {
+   "term": "DAU",
+   "expect": "m-dau-growth"
+  },
+  {
+   "term": "GMV",
+   "domain": "电商交易",
+   "asOf": "2024-06-30",
+   "expect": "m-gmv-v1"
+  },
+  {
+   "term": "GMV",
+   "domain": "电商交易",
+   "asOf": "2025-03-01",
+   "expect": "m-gmv-v2"
+  },
+  {
+   "term": "成交额",
+   "asOf": "2025-03-01",
+   "expect": "m-gmv-v2"
+  },
+  {
+   "term": "退款率",
+   "domain": "电商交易",
+   "expect": "clarify:system"
+  },
+  {
+   "term": "营收",
+   "expect": "m-revenue"
+  },
+  {
+   "term": "库存周转天数",
+   "asOf": "2025-06-01",
+   "expect": "m-turnover-new"
+  }
+ ]
+}

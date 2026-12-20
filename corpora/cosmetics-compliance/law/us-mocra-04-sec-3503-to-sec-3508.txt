@@ -1,0 +1,148 @@
+# P.L. 117-328 MoCRA — SEC. 3503
+
+SEC. 3503. ENFORCEMENT AND CONFORMING AMENDMENTS.
+     (a) IN GENERAL.—
+            (1) PROHIBITED ACTS.—Section 301 of the Federal Food,
+     Drug, and Cosmetic Act (21 U.S.C. 331), as amended by section
+     3210, is further amended—
+                  (A) by adding at the end the following:
+     ‘‘(hhh) The failure to register or submit listing information
+in accordance with section 607.
+     ‘‘(iii) The refusal or failure to follow an order under section
+611.’’; and
+                  (B) in paragraph (d), by striking ‘‘or 564’’ and inserting
+            ‘‘, 564, or 607’’.
+            (2) ADULTERATED PRODUCTS.—Section 601 of the Federal
+     Food, Drug, and Cosmetic Act (21 U.S.C. 361) is amended
+     by adding at the end the following:
+     ‘‘(f) If it has been manufactured or processed under conditions
+that do not meet the good manufacturing practice requirements
+of section 606.
+     ‘‘(g) If it is a cosmetic product, and the cosmetic product,
+including each ingredient in the cosmetic product, does not have
+adequate substantiation for safety, as defined in section 608(c).’’.
+            (3) MISBRANDED COSMETICS.—Section 602(b) of the Federal
+     Food, Drug, and Cosmetic Act (21 U.S.C. 362(b)) is amended—
+                  (A) by striking ‘‘and (2)’’ and inserting ‘‘(2)’’; and
+                  (B) by inserting after ‘‘numerical count’’ the following:
+            ‘‘; and (3) the information required under section 609’’.
+            (4) ADVERSE EVENT REPORTING.—The Federal Food, Drug,
+     and Cosmetic Act (21 U.S.C. 301 et seq.) is amended—
+                  (A) in section 301(e) (21 U.S.C. 331(e))—
+                       (i) by striking ‘‘564, 703’’ and inserting ‘‘564, 605,
+                  703’’; and
+                       (ii) by striking ‘‘564, 760’’ and inserting ‘‘564, 605,
+                  611, 760’’;
+                  (B) in section 301(ii) (21 U.S.C. 331(ii))—
+                       (i) by striking ‘‘760 or 761) or’’ and inserting ‘‘604,
+                  760, or 761) or’’; and
+                       (ii) by inserting ‘‘or required under section 605(a)’’
+                  after ‘‘report (as defined under section 760 or 761’’;
+                  (C) in section 801(a) (21 U.S.C. 381(a))—
+                       (i) by striking ‘‘under section 760 or 761’’ and
+                  inserting ‘‘under section 605, 760, or 761’’;
+                       (ii) by striking ‘‘defined in such section 760 or
+                  761’’ and inserting ‘‘defined in section 604, 760, or
+                  761’’;
+                       (iii) by striking ‘‘of such section 760 or 761’’ and
+                  inserting ‘‘of such section 605, 760, or 761’’; and
+                       (iv) by striking ‘‘described in such section 760 or
+                  761’’ and inserting ‘‘described in such section 605, 760,
+                  or 761’’; and
+                  (D) in section 801(b) (21 U.S.C. 381(b))—
+
+----- page 1401 of 1653 -----
+
+                          H. R. 2617—1401
+
+                   (i) by striking ‘‘requirements of sections 760 or
+               761,’’ and inserting ‘‘requirements of section 605, 760,
+               or 761’’;
+                   (ii) by striking ‘‘as defined in section 760 or 761’’
+               and inserting ‘‘as defined in section 604, 760, or 761’’;
+               and
+                   (iii) by striking ‘‘with section 760 or 761’’ and
+               inserting ‘‘with section 605, 760, or 761’’.
+    (b) EFFECTIVE DATES.—
+         (1) IN GENERAL.—The amendments made by subsection
+    (a) shall take effect on the date that is 1 year after the date
+    of enactment of this Act.
+         (2) LABELING REQUIREMENT.—Section 609(a) of the Federal
+    Food, Drug, and Cosmetic Act, as added by section 802, shall
+    take effect on the date that is 2 years after the date of enact-
+    ment of this Act.
+    (c) CONFIDENTIALITY.—
+         (1) IN GENERAL.—The Secretary shall take appropriate
+    measures to ensure that there are in effect effective procedures
+    to prevent the unauthorized disclosure of any trade secret or
+    confidential commercial information that is obtained by the
+    Secretary of Health and Human Services pursuant to this sub-
+    title, including the amendments made by this subtitle.
+         (2) CLARIFICATION.—Nothing in this subtitle, including the
+    amendments made by this subtitle, shall be construed to
+    authorize the disclosure of information that is prohibited from
+    disclosure under section 301(j) of the Federal Food, Drug, and
+    Cosmetic Act (21 U.S.C. 331(j)) or section 1905 of title 18,
+    United States Code, or that is subject to withholding under
+    section 552(b)(4) of title 5, United States Code.
+
+# P.L. 117-328 MoCRA — SEC. 3504
+
+SEC. 3504. RECORDS INSPECTION.
+     Section 704(a)(1) of the Federal Food, Drug, and Cosmetic Act
+(21 U.S.C. 374(a)(1)) is amended by inserting after the second
+sentence the following: ‘‘In the case of a facility (as defined in
+section 604) that manufactures or processes cosmetic products, the
+inspection shall extend to all records and other information
+described in sections 605, 606, and 610, when the standard for
+records inspection under such section applies.’’.
+
+# P.L. 117-328 MoCRA — SEC. 3505
+
+SEC. 3505. TALC-CONTAINING COSMETICS.
+    The Secretary of Health and Human Services—
+         (1) not later than one year after the date of enactment
+    of this Act, shall promulgate proposed regulations to establish
+    and require standardized testing methods for detecting and
+    identifying asbestos in talc-containing cosmetic products; and
+         (2) not later than 180 days after the date on which the
+    public comment period on the proposed regulations closes, shall
+    issue such final regulations.
+
+# P.L. 117-328 MoCRA — SEC. 3506
+
+SEC. 3506. PFAS IN COSMETICS.
+     (a) IN GENERAL.—The Secretary of Health and Human Services
+(referred to in this section as the ‘‘Secretary’’) shall assess the
+use of perfluoroalkyl and polyfluoroalkyl substances in cosmetic
+products and the scientific evidence regarding the safety of such
+use in cosmetic products, including any risks associated with such
+use. In conducting such assessment, the Secretary may, as appro-
+priate, consult with the National Center for Toxicological Research.
+
+----- page 1402 of 1653 -----
+
+                         H. R. 2617—1402
+
+    (b) REPORT.—Not later than 3 years after enactment of this
+Act, the Secretary shall publish on the website of the Food and
+Drug Administration a report summarizing the results of the assess-
+ment conducted under subsection (a).
+
+# P.L. 117-328 MoCRA — SEC. 3507
+
+SEC. 3507. SENSE OF THE CONGRESS ON ANIMAL TESTING.
+    It is the sense of the Congress that animal testing should
+not be used for the purposes of safety testing on cosmetic products
+and should be phased out with the exception of appropriate allow-
+ances.
+
+# P.L. 117-328 MoCRA — SEC. 3508
+
+SEC. 3508. FUNDING.
+    There is authorized to be appropriated $14,200,000 for fiscal
+year 2023, $25,960,000 for fiscal year 2024, and $41,890,000 for
+each of fiscal years 2025 through 2027, for purposes of conducting
+the activities under this subtitle (including the amendments made
+by this subtitle) and hiring personnel required to carry out this
+subtitle (including the amendments made by this subtitle).

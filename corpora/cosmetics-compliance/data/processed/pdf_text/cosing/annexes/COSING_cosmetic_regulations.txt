@@ -1,0 +1,165 @@
+# cosmetics pdf_text_extract (metadata; not part of the official PDF)
+# pdf_path: /workspace/knowledge-crawler/cosmetics/data/raw/cosing/annexes/COSING_cosmetic_regulations.pdf
+# source_url: https://api.tech.ec.europa.eu/cosing20/1.0/api/directives/export-cosmetic-regulations-pdf
+# extracted_at: 2026-11-25T10:06:28+08:00
+# timezone: Asia/Shanghai (UTC+8)
+# pages: 4
+# tool: pdftotext version 25.03.0
+# pdf_sha256: 8334ec3f054396ce5a0a0b2edc12710dbaa404541f91b5c355da80812f7a18f4
+# status: ok
+# --- begin extracted text ---
+----- page 1 of 4 -----
+
+List of Regulations
+                           Description                                        Official Journal             Application Application
+                                                                         No             Page       Date       date        date
+REGULATION (EC) No 1223/2009 OF THE EUROPEAN PARLIAMENT          (EC) 2009/1223      59        22/12/2009 11/07/2013
+AND OF THE COUNCIL of 30 November 2009 on cosmetic products
+
+First adaptation                                                 (EC) 2012/1000     1        01/04/2012
+
+amending annexes                                                 (EC) 2013/344      59       25/04/2013
+
+amending Annex III to Regulation (EC) No 1223/2009 of the        (EU) 2013/483      8        24/05/2013
+European Parliament and of the Council on cosmetic products
+
+Amending Annex II and III to Reg No. 1223/2009                   (EU) 2013/658      38       11/07/2013
+
+Amending Annex III                                               (EC) 2013/1197     34       25/11/2013 01/07/2014
+
+Cosmetic ingredient                                              (EU) 2014/358      5        10/04/2014
+
+Cosmetic ingredient                                              (EU) 2014/866      3        09/08/2014
+
+amending Annex V to Regulation (EC) No 1223/2009 of the          (EC) 2014/1003     1        26/09/2014
+European Parliament and of the Council on cosmetic products.
+
+amending Annex V to Regulation (EC) No 1223/2009 of the          (EC) 2014/1004     5        26/09/2014
+European Parliament and of the Council on cosmetic products
+
+Amending Annex III to Regulation (EC) No 1223/2009 of the        (EU) 2015/1190     115      21/07/2015 10/08/2015
+European Parliament and of the Council on cosmetic products
+
+amending Annexes II and VI to Regulation (EC) No 1223/2009 of the (EU) 2015/1298    22       29/07/2015
+European Parliament and of the Council on cosmetic products
+
+amending Annex III to Regulation (EC) No 1223/2009 of the        (EU) 2016/314      2        05/03/2016 24/03/2016
+European Parliament and of the Council on cosmetic products
+
+Amending Annex VI to Regulation (EC) No 1223/2009 of the         (EU) 2016/621      4        22/04/2016 11/05/2016
+European Parliament and of the Council on cosmetic products
+
+----- page 2 of 4 -----
+
+Amending Annex III to Regulation (EC) No 1223/2009 of the          (EU) 2016/622    7    22/04/2016 11/05/2016
+European Parliament and of the Council on cosmetic products
+
+Amending Annex IV to Regulation (EC) No 1223/2009 of the           (EC) 2016/1120   1    12/07/2016 01/08/2016
+European Parliament and of the Council on cosmetic products
+
+Amending Annex V to Regulation (EC) No 1223/2009 of the            (EU) 2016/1121   4    12/07/2016 01/08/2016
+European Parliament and of the Council on cosmetic products
+
+Commission Regulation (EU) 2016/1120 of 11 July 2016 amending      (EU) 2016/1120   1    12/07/2016
+Annex IV to Regulation (EC) No 1223/2009
+Amending Annex VI to Regulation (EC) No 1223/2009 of the           (EU) 2016/1143   40   14/07/2016 04/08/2016
+European Parliament and of the Council on cosmetic products
+
+Commission Regulation (EU) 2016/1143 of 13 July 2016 amending      (EU) 2016/114    40   14/07/2016
+Annex VI to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2016/1198 of 22 July 2016 amending      (EU) 2016/1198   10   23/07/2016
+Annex V to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2017/237 of 10 February 2017            (EU) 2017/237    12   11/02/2017
+amending Annex III to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2017/238 of 10 February 2017            (EU) 2017/238    37   11/02/2017
+amending Annex VI to Regulation (EC) No 1223/2009 o
+Commission Regulation (EU) 2017/1224 of 6 July 2017 amending       (EU) 2017/1224   16   07/07/2017
+Annex V to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2017/1410 of 2 August 2017 amending     (EU) 2017/1410   1    03/08/2017
+Annexes II and III to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2017/1413 of 3 August 2017 amending     (EU) 2017/141    1    04/08/2017
+Annex IV to Regulation (EC) No 1223/2009
+COMMISSION REGULATION (EU) 2017/1413 of 3 August 2017              (EU) 2017/1413   1    04/08/2017
+amending Annex IV to Regulation (EC) No 1223/2009
+Corrigendum to Commission Regulation (EU) 2017/2228 of 4           (EU) 2017/2228   55   09/12/2017
+December 2017 amending Annex III to Regulation (EC) No
+1223/2009
+Commission Regulation (EU) 2018/885 of 20 June 2018 amending       (EU) 2018/885    1    21/06/2018
+Annex VI to Regulation (EC) No 1223/2009
+Corrigendum to Commission Regulation (EU) 2018/978 of 9 July       (EU) 2018/978    27   19/07/2018
+2018 amending Annexes II and III to Regulation (EC) No 1223/2009
+
+Commission Regulation (EU) 2018/1847 of 26 November 2018           (EU) 2018/1847   1    27/11/2018
+amending Annex V to Regulation (EC) No 1223/2009 of the
+European Parliament and of the Counci
+Commission Regulation (EU) 2019/680 of 30 April 2019 amending      (EU) 2019/680    3    02/05/2019
+Annex VI to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2019/681 of 30 April 2019 amending      (EU) 2019/681    5    02/05/2019
+Annex II to Regulation (EC) No 1223/2009
+
+----- page 3 of 4 -----
+
+Commission Regulation (EU) 2019/698 of 30 April 2019 amending        (EU) 2019/698    66    07/05/2019
+Annexes III and V to Regulation (EC) No 1223/2009
+Commission Decision (EU) 2019/701 of 5 April 2019 establishing a     (EU) 2019/701    1     08/05/2019
+glossary of common ingredient names for use in the labelling of
+cosmetic products
+Commission Regulation (EU) 2019/831 of 22 May 2019 amending          (EU) 2019/831    29    23/05/2019
+Annexes II, III and V to Regulation (EC) No 1223/2009
+
+Commission Regulation (EU) 2019/1857 of 6 November 2019              (EU) 2019/1857   3     07/11/2019
+amending Annex VI to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2019/1858 of 6 November 2019              (EC) 2019/1858   7     07/11/2019
+amending Annex V to Regulation (EC) No 1223/2009 of the
+European Parliament and of the Council
+Corrigendum to Commission Regulation (EU) 2019/1966 of 27            (EU) 2019/1966   80    13/12/2019
+November 2019 amending and correcting Annexes II, III and V to
+Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2020/1682 of 12/11/2020 amending          (EU) 2020/1682   31    13/11/2020
+Annex III to Regulation (EC) No 1223/2009 of the European
+Parliament and of the Council.
+Commission Regulation (EU) 2020/1683 of 12/11/2020 amending          (EU) 2020/1683   34    13/11/2020
+Annexes II and III to Regulation (EC) No 1223/2009 of the European
+Parliament and Council.
+Commission Regulation (EU) 2020/1684 of 12/11/2020 amending          (EU) 2020/1684   42    13/11/2020
+Annex VI to Regulation (EC) No 1223/2009 of the European
+Parliament and of the Council.
+Commission Regulation (EU) 2021/85 amending and correcting           (EU) 2021/850    44    28/05/2021
+Annex II and amending Annexes III, IV and VI to Regulation (EC) No
+1223/2009
+amending Annexes II and III to Regulation (EC) No 1223/2009 of the   (EU) 2021/1099   29    06/07/2021
+European Parliament and of the Council on cosmetic products
+
+COMMISSION REGULATION (EU) 2021/1902 amending Annexes II, III (EU) 2021/1902          120   03/11/2021 01/03/2022
+and V to Regulation (EC) No 1223/2009
+Commission Regulation (EU) 2022/135 amending Regulation (EC) No (EU) 2022/135         2     01/02/2022
+1223/2009
+Commission Regulation (EU) 2022/1176 amending Regulation (EC) (EU) 2022/1176          51    08/07/2022
+No 1223/2009
+Commission Regulation (EU) 2022/1531 amending Regulation (EC) (EU) 2022/1531          3     16/09/2022
+No 1223/2009
+COMMISSION REGULATION (EU) 2022/2195 amending Regulation        (EU) 2022/2195        32    11/11/2022
+(EC) No 1223/2009
+COMMISSION REGULATION (EU) 2023/1490 of 19 July 2023            (EU) 2023/1490        7     20/07/2023 01/12/2023
+amending Regulation (EC) No 1223/2009.
+COMMISSION REGULATION (EU) 2023/1545 of 26 July 2023            (EU) 2023/1545        1     27/07/2023
+amending Regulation (EC) No 1223/2009
+
+----- page 4 of 4 -----
+
+COMMISSION REGULATION (EU) 2024/858 of 14 March 2024                   (EU) 2024/858   1   15/03/2024 01/02/2025 01/11/2025
+amending Regulation (EC) No 1223/2009.
+COMMISSION REGULATION (EU) 2024/996 of 3 April 2024 amending (EU) 2024/996             1   04/04/2024
+Regulation (EC) No 1223/2009.
+Commission Regulation (EU) 2025/877 of 12 May 2025 amending            (EU) 2025/877   1   13/05/2025 01/09/2025
+Regulation (EC) No 1223/2009.
+COMMISSION REGULATION (EU) 2026/78 of 12 January 2026                  (EU) 2026/78    1   13/01/2026 01/05/2026
+amending Regulation (EC) No 1223/2009
+COMMISSION REGULATION (EU) 2026/909 of 27 April 2026                   (EU) 2026/909   1   28/04/2026
+amending Regulation (EC) No 1223/2009 of the European
+Parliament and of the Council as regards the use of Benzyl Salicylate,
+Triphenyl Phosphate, Ammonium Silver Zinc Aluminium Silicate,
+Aluminium, water-soluble zinc salts, Acetylated Vetiver Oil, Citral,
+HC Blue No 18, HC Red No 18, HC Yellow No 16, Hydroxypropyl-p-
+phenylenediamine and its dihydrochloride salt, and DHHB in
+cosmetic products.

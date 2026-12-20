@@ -1,0 +1,27 @@
+# cosmetics pdf_text_extract (metadata; not part of the official PDF)
+# pdf_path: /workspace/knowledge-crawler/cosmetics/data/raw/cosing/annexes/COSING_other_regulations.pdf
+# source_url: https://api.tech.ec.europa.eu/cosing20/1.0/api/directives/export-other-regulations-pdf
+# extracted_at: 2026-11-25T10:06:28+08:00
+# timezone: Asia/Shanghai (UTC+8)
+# pages: 1
+# tool: pdftotext version 25.03.0
+# pdf_sha256: c8cf2180819bccf4a6973edb3a87d634e3118d8e69ee0c92e4bcc0b87d2eb296
+# status: ok
+# --- begin extracted text ---
+----- page 1 of 1 -----
+
+List of Other Regulations
+                           Description                                         Official Journal             Application Application
+                                                                          No             Page       Date       date        date
+Regulation (EC) No 1907/2006 of the European Parliament and of    (EC) 2006/1907      396       30/12/2006 01/06/2007 31/12/9999
+the Council of 18 December 2006
+Regulation (EC) No 1272/2008 of ..EP and Council on CLP           (EC) 2008/1272     1        31/12/2008
+
+Commission Regulation (EC) No 552/2009 of (No 1907/2006 Annex (EC) 2009/552          7        26/06/2009 27/06/2009
+XVII) "marketing of dangerous substances"
+Commission Regulation (EC) No 790/2009 Classification, labeling and (EC) 2009/790    1        05/09/2009 01/12/2010
+packaging of substances and mixtures
+(EC) No 1005/2009 ...EP and Council on "substances that deplete the (EC) 2009/1005   1        31/10/2009 01/01/2010 30/06/2011
+ozone layer"
+COMMISSION REGULATION (EU) 2024/1328 of 16 May 2024                 (EU) 2024/1328   1        17/05/2024
+amending Annex XVII to Regulation (EC) No 1907/2006

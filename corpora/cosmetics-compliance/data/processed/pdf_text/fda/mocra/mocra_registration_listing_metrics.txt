@@ -1,0 +1,188 @@
+# cosmetics pdf_text_extract (metadata; not part of the official PDF)
+# pdf_path: /workspace/knowledge-crawler/cosmetics/data/raw/fda/mocra/mocra_registration_listing_metrics.pdf
+# source_url: https://www.fda.gov/media/186218/download
+# extracted_at: 2026-11-25T10:06:30+08:00
+# timezone: Asia/Shanghai (UTC+8)
+# pages: 4
+# tool: pdftotext version 25.03.0
+# pdf_sha256: fa6ddee3a9e5ef087a93e23155579eab682ab67988c49616ad1907bf321018f6
+# status: ok
+# --- begin extracted text ---
+----- page 1 of 4 -----
+
+Domestic Registered Facilities by State/Territory1
+                               Number of Domestic
+           State/Territory
+                               Registered Facilities
+Alabama (AL)                             8
+Alaska (AK)                              2
+Arizona (AZ)                            42
+Arkansas (AR)                           13
+California (CA)                        447
+Colorado (CO)                           57
+Connecticut (CT)                        21
+Delaware (DE)                           19
+District Of Columbia (DC)                2
+Florida (FL)                           241
+Georgia (GA)                            35
+Hawaii (HI)                              5
+Idaho (ID)                              16
+Illinois (IL)                           87
+Indiana (IN)                            30
+Iowa (IA)                               11
+Kansas (KS)                              7
+Kentucky (KY)                           12
+Louisiana (LA)                          10
+Maine (ME)                               4
+Maryland (MD)                           21
+Massachusetts (MA)                      26
+Michigan (MI)                           34
+Minnesota (MN)                          38
+Mississippi (MS)                         7
+Missouri (MO)                           23
+Montana (MT)                             6
+Nebraska (NE)                            3
+Nevada (NV)                             30
+New Hampshire (NH)                       7
+New Jersey (NJ)                        163
+New Mexico (NM)                         13
+New York (NY)                          136
+North Carolina (NC)                     51
+Ohio (OH)                               54
+Oklahoma (OK)                            2
+Oregon (OR)                             24
+Pennsylvania (PA)                       47
+Puerto Rico (PR)                        14
+Rhode Island (RI)                        9
+South Carolina (SC)                     18
+Tennessee (TN)                          39
+
+----- page 2 of 4 -----
+
+  Texas (TX)                                                     144
+  Utah (UT)                                                       48
+  Vermont (VT)                                                     9
+  Virginia (VA)                                                   15
+  Washington (WA)                                                 38
+  West Virginia (WV)                                               3
+  Wisconsin (WI)                                                  39
+  Wyoming (WY)                                                    11
+                    Total                                       2,141
+1
+  Table reflects current list of states/territories with reported facilities as of July 2, 2025
+
+
+
+
+ Foreign Registered Facilities by Country1
+                                             Number of Foreign
+               Country
+                                             Registered Facilities
+ Andorra (AND)                                         1
+ Argentina (ARG)                                      15
+ Armenia (ARM)                                         3
+ Aruba (ABW)                                           1
+ Australia (AUS)                                      83
+ Austria (AUT)                                         9
+ Belgium (BEL)                                         8
+ Brazil (BRA)                                        149
+ Bulgaria (BGR)                                       13
+ Cambodia (KHM)                                        1
+ Canada (CAN)                                        161
+ Cape Verde (CPV)                                      1
+ Chad (TCD)                                            1
+ Chile (CHL)                                          13
+ China (CHN)                                        5,806
+ Colombia (COL)                                       87
+ Costa Rica (CRI)                                      3
+ Cote D''Ivoire (CIV)                                  5
+ Croatia (HRV)                                         1
+ Curaçao (CUW)                                         1
+ Cyprus (CYP)                                          1
+ Czech Republic (CZE)                                 10
+ Denmark (DNK)                                         7
+ Dominican Republic (DOM)                             42
+ Ecuador (ECU)                                         8
+ Egypt (EGY)                                           5
+ El Salvador (SLV)                                     3
+ Estonia (EST)                                         4
+ Fiji (FJI)                                            2
+
+----- page 3 of 4 -----
+
+Finland (FIN)           5
+France (FRA)          254
+French Guiana (GUF)     1
+Germany (DEU)         102
+Ghana (GHA)             4
+Greece (GRC)           11
+Guatemala (GTM)         9
+Hong Kong (HKG)        71
+Hungary (HUN)           9
+Iceland (ISL)           3
+India (IND)           396
+Indonesia (IDN)        38
+Ireland (IRL)           8
+Israel (ISR)           68
+Italy (ITA)           297
+Japan (JPN)           224
+Jordan (JOR)            4
+Kazakhstan (KAZ)        1
+Korea, North (PRK)      4
+Korea, South (KOR)    737
+Laos (LAO)              1
+Latvia (LVA)            3
+Lebanon (LBN)           6
+Liberia (LBR)           1
+Lithuania (LTU)         3
+Luxembourg (LUX)        3
+Madagascar (MDG)        1
+Malaysia (MYS)         34
+Mauritius (MUS)         1
+Mexico (MEX)          164
+Moldova (MDA)           1
+Monaco (MCO)            2
+Morocco (MAR)           6
+Netherlands (NLD)      17
+New Zealand (NZL)      20
+Nigeria (NGA)           1
+Oman (OMN)              3
+Pakistan (PAK)          8
+Palau (PLW)             1
+Peru (PER)              2
+Philippines (PHL)      38
+Poland (POL)           58
+Portugal (PRT)         14
+Romania (ROU)           2
+Russia (RUS)            6
+San Marino (SMR)        1
+Senegal (SEN)           1
+Serbia (SRB)            7
+Singapore (SGP)        12
+
+----- page 4 of 4 -----
+
+    Slovakia (SVK)                                             1
+    Slovenia (SVN)                                             3
+    Somalia (SOM)                                              1
+    South Africa (ZAF)                                        23
+    Spain (ESP)                                              125
+    Sri Lanka (LKA)                                            6
+    Sweden (SWE)                                              13
+    Switzerland (CHE)                                         27
+    Syria (SYR)                                                1
+    Taiwan (TWN)                                             138
+    Thailand (THA)                                            41
+    Togo (TGO)                                                 1
+    Turkey (TUR)                                             111
+    Uganda (UGA)                                               1
+    Ukraine (UKR)                                              7
+    United Arab Emirates (ARE)                                40
+    United Kingdom (GBR)                                     132
+    Uruguay (URY)                                              1
+    Venezuela (VEN)                                            4
+    Vietnam (VNM)                                            120
+    Zimbabwe (ZWE)                                             1
+                   Total                                    9,908
+1
+    Table reflects current list of countries with reported facilities as of July 2, 2025
